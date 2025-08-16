@@ -1,0 +1,8 @@
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.macos/
+.android/
+.ios/
+.packages
+pubspec.lock
